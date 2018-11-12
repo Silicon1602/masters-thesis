@@ -1,0 +1,44 @@
+{
+    "3d_plot": {
+        "enabled": false
+    },
+
+    "median_plot": {
+        "enabled": true,
+        "labels": [
+            "infiniband (RC)",
+            "shmem"
+        ],
+        "axis_labels": {
+            "x": "sample generation rate [Hz]",
+            "y": "$\\tilde{t}_{lat}$ [µs]"
+        },
+        "ticks": {
+            "x": [100, 2500, 5000, 10000, 25000, 50000, 100000],
+            "y": [0, 1, 2, 3, 4]
+        },
+
+        "log_scale": false,
+        "print_missed_steps": true,
+
+        "colors": [
+             "#000000",
+             "#00549f"
+        ],
+
+        "markers": [
+            "^",
+            "v"
+        ],
+
+        "dimensions": {
+            "legend": [3.1, 0.55]
+        },
+
+        "legend_columns": 3
+    },
+
+    "histograms": {
+        "enabled": false
+    }
+}

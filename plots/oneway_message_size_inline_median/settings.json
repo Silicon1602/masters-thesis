@@ -1,0 +1,25 @@
+{
+    "labels": [
+        "send (inline)",
+        "rdma write (inline)"
+    ],
+    "colors": [
+        "#00549f",
+        "#8ebae5"
+    ],
+    "markers": [
+        "^",
+        "v"
+    ],
+    "iter_to_start_new_plot": [0, 2, 4],
+    "iter_to_end_plot": [1, 3, 4],
+    "skip_label": [0, 0, 0, 0, 0],
+    "columns_legend": 2,
+    
+    "dimensions": {
+        "legend": [3.2, 0.31],
+        "figure": [4, 4]
+    },
+
+    "limits": [12, 3000]
+}

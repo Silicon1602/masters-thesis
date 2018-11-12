@@ -1,0 +1,10 @@
+{
+    "labels": [
+        "$\\mathtt{t_{recv}-t_{subm}^{reg.}}$",
+        "$\\mathtt{t_{recv}-t_{subm}^{inl.}}$"
+    ],
+    "compare_tests": true,
+    "dimensions": {
+        "legend": [2.3, 0.35]
+    }
+}

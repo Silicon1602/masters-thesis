@@ -1,0 +1,39 @@
+\begin{table}[ht!]
+    \vspace{3.5cm}
+    \footnotesize
+	\centering
+    \caption{The benchmark's settings which were used to analyze whether the steep slope between \SI{128}{\byte} and \SI{256}{\byte} in \autoref{fig:oneway_message_size} was caused by the non-constant burst sizes, with $j\in[0,7]$.}
+	\label{tab:oneway_settings_message_size_inline}
+	\vspace{3mm}
+
+     \footnotesize
+     \begin{tabular}{!{\hspace{-2pt}}c|!{\hspace{-8pt}}c!{\hspace{-6pt}}c!{\hspace{-4pt}}c!{\hspace{-2pt}}c!{\hspace{-6pt}}c!{\hspace{-2pt}}ccc!{\hspace{-3pt}}ccc!{\hspace{-9pt}}} 
+         \multicolumn{1}{c}{} & \rot{service type} & \rot{polling (send)} & \rot{polling (recv)} & \rot{inline mode} & \rot{unsignaled}& \rot{operation} & \rot{burst size} & \rot{repetitions} & \rot{loop pauses} & \rot{timestamp} & \rotright{message size}\\
+	 \hlineB{3}
+	 \Tstrut
+         \autoref{fig:oneway_message_size_inline_a} {\color{plot_blue}\rlap{\hspace{0.195em}\blacktriangle}\textbf{---}} & \graycellleftline{\acrshort{rc}} & busy & busy & \OK & \enspace\NO & \graycell{send} & 2730 & 10 &\SI{0}{\nano\second} & $t_{subm}$ & \graycellright{$\SI[parse-numbers=false]{8\cdot2^j}{\byte}$}
+	 \Bstrut\\
+
+	 \Tstrut
+         \autoref{fig:oneway_message_size_inline_a} {\color{plot_light_blue}\rlap{\hspace{0.195em}\blacktriangledown}\textbf{---}} & \graycellleftline{\acrshort{rc}} & busy & busy & \OK & \enspace\NO & \graycell{rdma} & 2730 & 10 &\SI{0}{\nano\second} & $t_{subm}$ & \graycellright{$\SI[parse-numbers=false]{8\cdot2^j}{\byte}$}
+	 \Bstrut\\
+
+     \hline
+
+	 \Tstrut
+         \autoref{fig:oneway_message_size_inline_b} {\color{plot_blue}\rlap{\hspace{0.195em}\blacktriangle}\textbf{---}} & \graycellleftline{\acrshort{uc}} & busy & busy & \OK & \enspace\NO & \graycell{send} & 2730 & 10 & \SI{0}{\nano\second} & $t_{subm}$ & \graycellright{$\SI[parse-numbers=false]{8\cdot2^j}{\byte}$}
+	 \Bstrut\\
+
+	 \Tstrut
+         \autoref{fig:oneway_message_size_inline_b} {\color{plot_light_blue}\rlap{\hspace{0.195em}\blacktriangledown}\textbf{---}} & \graycellleftline{\acrshort{uc}} & busy & busy & \OK & \enspace\NO & \graycell{rdma} & 2730 & 10 & \SI{0}{\nano\second} & $t_{subm}$ & \graycellright{$\SI[parse-numbers=false]{8\cdot2^j}{\byte}$}
+	 \Bstrut\\
+
+     \hline
+
+	 \Tstrut
+         \autoref{fig:oneway_message_size_inline_c} {\color{plot_blue}\hspace{0.1em}\rlap{\hspace{0.195em}\blacktriangle}\textbf{---}} & \graycellleftline{\acrshort{ud}} & busy & busy & \OK & \enspace\NO & \graycell{send} & 2730 & 10 & \SI{0}{\nano\second} & $t_{subm}$ & \graycellright{$\SI[parse-numbers=false]{8\cdot2^j}{\byte}$}
+	 \Bstrut\\
+\hlineB{3}
+	\end{tabular}
+\newpage
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[ht!]
+	\centering
+    \caption{The benchmark's settings which were used to analyze the difference in time between the moment that a \acrfull{wr} is submitted to the \acrfull{sq} and the moment the corresponding message is actually sent.}
+	\label{tab:oneway_settings_submit_send_comparison}
+	\vspace{3mm}
+
+     \footnotesize
+     \begin{tabular}{!{\hspace{-2pt}}c|!{\hspace{-2pt}}c!{\hspace{-4pt}}c!{\hspace{-4pt}}c!{\hspace{-4pt}}c!{\hspace{-6pt}}c!{\hspace{-2pt}}ccc!{\hspace{-3pt}}ccc!{\hspace{-5pt}}} 
+         \multicolumn{1}{c}{} & \rot{service type} & \rot{polling (send)} & \rot{polling (recv)} & \rot{inline mode} & \rot{unsignaled}& \rot{operation} & \rot{burst size} & \rot{repetitions} & \rot{loop pauses} & \rot{timestamp} & \rotright{message size}\\
+	 \hlineB{3}
+	 \Tstrut
+         \autoref{fig:oneway_submit_send_comparison}  & \acrshort{uc} & busy & busy & \NO & \enspace\NO & send & 8000 & 20 & \SI{0}{\nano\second} & \graycell{$t_{subm}$} & \SI{32}{\byte}
+	 \Bstrut\\
+
+	 \Tstrut
+         \autoref{fig:oneway_submit_send_comparison}  & \acrshort{uc} & busy & busy & \NO & \enspace\NO & send & 8000 & 20 & \SI{0}{\nano\second} & \graycell{$t_{send}$} & \SI{32}{\byte}
+	 \Bstrut\\
+	\hlineB{3}
+	\end{tabular}
+\newpage
+\end{table}

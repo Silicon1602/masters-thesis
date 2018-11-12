@@ -1,0 +1,50 @@
+{
+    "3d_plot": {
+        "enabled": false
+    },
+
+    "median_plot": {
+        "enabled": true,
+        "labels": [
+            "nanomsg",
+            "nanomsg (lo)",
+            "zeromq",
+            "zeromq (lo)"
+        ],
+        "axis_labels": {
+            "x": "sample generation rate [Hz]",
+            "y": "$\\tilde{t}_{lat}$ [µs]"
+        },
+        "ticks": {
+            "x": [100, 2500, 5000, 10000, 25000, 50000, 100000],
+            "y": []
+        },
+
+        "log_scale": true,
+        "print_missed_steps": false,
+
+        "colors": [
+             "#000000",
+             "#808080",
+             "#00549f",
+             "#8ebae5"
+        ],
+
+        "markers": [
+            "^",
+            "^",
+            "v",
+            "v"
+        ],
+
+        "dimensions": {
+            "legend": [2.53,0.52]
+        },
+
+        "legend_columns": 2
+    },
+
+    "histograms": {
+        "enabled": false
+    }
+}
