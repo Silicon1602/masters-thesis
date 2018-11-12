@@ -36,8 +36,6 @@
 \RequirePackage{relsize}
 \RequirePackage{enumitem}
 
-%For German hyphenation in statement and admonition
-\hyphenation{Vor-schrif-ten}
 %------------------------------------------------------------------------------%
 % Command and environment definitions
 %------------------------------------------------------------------------------%
